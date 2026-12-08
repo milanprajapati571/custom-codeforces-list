@@ -52,6 +52,44 @@ Works in any modern WebExtension-compatible browser:
 
 ---
 
+## How to Use
+
+Make sure you are **logged in to Codeforces** for the sidebar and profile dashboard features to appear.
+
+### 1. Save Problems & Notes from a Problem Page
+1. Open any Codeforces problem (`/problemset/problem/...`, `/contest/.../problem/...`, or `/gym/.../problem/...`).
+2. Look at the **Custom Lists** box in the right sidebar.
+3. **Add to an existing list:** Check one or more lists in the checklist. Membership badges at the top update right away.
+4. **Create a new list:** Type a name in **New list name...** and click **Create & Add**.
+5. **Add or edit notes (up to 200 words):**
+   - Notes are saved **per list**. If the problem is in multiple lists, pick which list's note to edit from the `Note for:` dropdown.
+   - Check **Apply note to all checked lists** if you want the same note saved across every list containing that problem, then click **Save Note**.
+
+### 2. Manage Lists & Track Progress on Your Profile
+1. Open your own Codeforces profile (`/profile/<your-handle>`).
+2. Scroll to the **My Custom Problem Lists** section:
+   - **Progress:** Each list header shows `Solved / Total` counts and a progress bar synced from your Codeforces submissions. Click **↻ Sync Status** anytime to refresh.
+   - **Quick-Add:** Enter a problem ID (like `1900A` or `1900C1`) or full Codeforces problem URL, choose a target list (or `[ + New list... ]`), and click **Add Problem**.
+   - **Filter & Sort:** Search by title/URL/note, filter by `All Status` / `Unsolved Only` / `Solved Only`, and sort by date added, rating, or unsolved-first.
+   - **Manage Lists & Items:** Click `✏️` to rename a list, `🗑️` on a header to delete a list, `📝` on a row to edit its note, `⇄` to move or copy a problem to another list, or `✕` to remove a problem.
+
+### 3. Quick Access from the Toolbar Popup
+1. Click the **Codeforces Custom Lists** icon in your browser toolbar from any tab (pin it for one-click access).
+2. Filter by list or solved status, search problems/notes, or quick-add a problem by ID/URL.
+3. Click **Random** to open a random unsolved problem from your current filter in a new tab.
+
+### 4. Export, Share & Import Lists (JSON)
+- **Export / Share:** Click **Export / Copy** on your profile page, select the lists you want, and either **Download `.json`** or **Copy JSON** to share with friends.
+- **Import:** Click **Import JSON** on your profile page to upload a `.json` file or paste shared JSON directly.
+  - Importing your own backup merges into your existing lists without duplicating problems.
+  - Importing someone else's lists tags them as `[ imported from <username> ]` so your existing lists stay untouched.
+
+### 5. Theme Toggle & Optional Cloud Sync
+- **Light / Dark Theme:** The extension defaults to a clean white theme. Click **🌙 Dark** / **☀️ Light** in the sidebar, profile header, or popup to switch anytime—your choice syncs across all tabs.
+- **Cloud Sync:** Check **Cloud Sync** (or **Sync** in the popup) to store lists in your browser's `storage.sync` (within the ~100 KB browser sync quota). Uncheck it to keep lists in local browser storage only.
+
+---
+
 ## Privacy & Security
 
 - **Minimal permissions**: Only requests `storage` permission.
