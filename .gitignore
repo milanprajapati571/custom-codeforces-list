@@ -1,0 +1,21 @@
+# OS & Editor
+.DS_Store
+Thumbs.db
+desktop.ini
+*.swp
+*.swo
+.vscode/
+.idea/
+
+# Extension build artifacts
+*.zip
+*.crx
+*.xpi
+*.pem
+dist/
+build/
+
+# Node / Logs
+node_modules/
+npm-debug.log*
+*.log

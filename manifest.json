@@ -1,0 +1,43 @@
+{
+  "manifest_version": 3,
+  "name": "Codeforces Custom Lists",
+  "version": "1.1.0",
+  "description": "Save Codeforces problems into custom lists with notes, solved tracking, filters, dark mode, and cross-browser sync.",
+  "permissions": ["storage"],
+  "icons": {
+    "16": "icons/icon16.png",
+    "48": "icons/icon48.png",
+    "128": "icons/icon128.png"
+  },
+  "action": {
+    "default_popup": "popup.html",
+    "default_title": "Codeforces Custom Lists",
+    "default_icon": {
+      "16": "icons/icon16.png",
+      "48": "icons/icon48.png",
+      "128": "icons/icon128.png"
+    }
+  },
+  "content_scripts": [
+    {
+      "matches": [
+        "*://*.codeforces.com/problemset/problem/*",
+        "*://*.codeforces.com/contest/*/problem/*",
+        "*://*.codeforces.com/gym/*/problem/*"
+      ],
+      "css": ["styles.css"],
+      "js": ["shared.js", "content_problem.js"]
+    },
+    {
+      "matches": ["*://*.codeforces.com/profile/*"],
+      "css": ["styles.css"],
+      "js": ["shared.js", "content_profile.js"]
+    }
+  ],
+  "browser_specific_settings": {
+    "gecko": {
+      "id": "codeforces-custom-lists@milanprajapati571.github.io",
+      "strict_min_version": "109.0"
+    }
+  }
+}

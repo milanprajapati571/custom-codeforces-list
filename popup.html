@@ -1,0 +1,56 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Codeforces Custom Lists</title>
+    <link rel="stylesheet" href="styles.css" />
+</head>
+<body class="cf-cl-root cf-cl-popup-body">
+    <div class="cf-cl-popup-wrap">
+        <div class="cf-cl-popup-header">
+            <h1 class="cf-cl-popup-title">Codeforces Custom Lists</h1>
+            <div style="display: flex; align-items: center; gap: 6px;">
+                <button type="button" id="popup-theme-toggle" class="cf-cl-btn cf-cl-btn-sm">🌙 Dark</button>
+                <label class="cf-cl-sync-label" title="Sync lists across browsers (~100 KB limit)">
+                    <input type="checkbox" id="popup-sync-toggle" />
+                    <span>Sync</span>
+                </label>
+            </div>
+        </div>
+
+        <div class="cf-cl-popup-controls">
+            <div class="cf-cl-popup-row">
+                <select id="popup-list-filter" class="cf-cl-select"></select>
+                <select id="popup-status-filter" class="cf-cl-select" style="max-width: 110px;">
+                    <option value="all">All</option>
+                    <option value="unsolved">Unsolved</option>
+                    <option value="solved">Solved</option>
+                </select>
+            </div>
+            <div class="cf-cl-popup-row">
+                <input type="text" id="popup-search" class="cf-cl-input" placeholder="Search problems or notes..." />
+                <button type="button" id="popup-random-btn" class="cf-cl-btn cf-cl-btn-primary" title="Open a random matching problem">Random</button>
+            </div>
+            <div class="cf-cl-popup-row">
+                <input type="text" id="popup-quickadd-input" class="cf-cl-input" placeholder="Quick-add (e.g. 1900A or URL)..." />
+                <button type="button" id="popup-quickadd-btn" class="cf-cl-btn">Add</button>
+            </div>
+            <div id="popup-msg" class="cf-cl-msg" style="display: none;"></div>
+        </div>
+
+        <div id="popup-list" class="cf-cl-popup-list"></div>
+
+        <div class="cf-cl-popup-footer">
+            <span id="popup-summary" class="cf-cl-muted-text"></span>
+            <div style="display: flex; gap: 6px;">
+                <button type="button" id="popup-copy-json" class="cf-cl-btn cf-cl-btn-sm">Copy JSON</button>
+                <button type="button" id="popup-open-cf" class="cf-cl-btn cf-cl-btn-sm">Codeforces</button>
+            </div>
+        </div>
+    </div>
+
+    <script src="shared.js"></script>
+    <script src="popup.js"></script>
+</body>
+</html>
